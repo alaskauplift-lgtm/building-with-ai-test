@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="build-check" content="hark-test-001">
+  <title>Building With AI</title>
+  <style>
+    :root { --ink:#1b1f24; --muted:#5b6470; --accent:#1f6feb; --bg:#fafaf7; --card:#ffffff; --line:#e6e4dd; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; font-size:18px; }
+    .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+    header { padding:72px 0 48px; }
+    .tag { display:inline-block; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:16px; }
+    h1 { font-size:clamp(32px,7vw,52px); line-height:1.1; letter-spacing:-.02em; margin-bottom:20px; }
+    .sub { font-size:clamp(18px,3.5vw,21px); color:var(--muted); max-width:36em; }
+    section { padding:24px 0 64px; }
+    h2 { font-size:26px; margin-bottom:20px; letter-spacing:-.01em; }
+    ol { list-style:none; counter-reset:m; display:grid; gap:12px; }
+    li { counter-increment:m; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; display:flex; align-items:center; gap:16px; font-weight:500; }
+    li::before { content:counter(m); flex:0 0 36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:16px; }
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:15px; text-align:center; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <span class="tag">Building With AI</span>
+    <h1>Learn to run a business with AI as your team</h1>
+    <p class="sub">An 8-module course for teens and business owners, built around one real business.</p>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>The 8 Modules</h2>
+      <ol>
+        <li>The owner's mindset</li>
+        <li>Think first, then delegate</li>
+        <li>Writing the brief</li>
+        <li>Verify everything</li>
+        <li>Talk to real people</li>
+        <li>Build the offer</li>
+        <li>Systems and operators</li>
+        <li>Stewardship and judgment</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap">Test build by Hark Pro</footer>
+</body>
+</html>
